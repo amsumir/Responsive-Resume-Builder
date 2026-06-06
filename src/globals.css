@@ -1,0 +1,14 @@
+
+/* Mobile preview: scale down 816px resume to fit container */
+@media (max-width: 1023px) {
+  .mobile-preview-scaler {
+    overflow: hidden;
+    height: calc(816px * var(--preview-scale, 0.45));
+  }
+  .mobile-preview-scaler #resume-preview {
+    transform-origin: top left;
+    transform: scale(var(--preview-scale, 0.45));
+    width: calc(100% / var(--preview-scale, 0.45));
+    pointer-events: none;
+  }
+}
